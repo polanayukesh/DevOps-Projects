@@ -1,0 +1,9 @@
+pipeline {
+  agent any
+  stages {
+    stage('Checkout') { steps { checkout scm } }
+    stage('Build') { steps { sh 'echo Building Java (placeholder)' } }
+    stage('Test') { steps { sh 'echo Running tests (placeholder)' } }
+    stage('Dockerize') { steps { sh 'docker build -t java-app .' } }
+  }
+}
